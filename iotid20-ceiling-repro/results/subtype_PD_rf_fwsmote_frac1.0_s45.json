@@ -1,0 +1,213 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "subtype",
+ "protocol": "D",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 45,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "DoS-Synflooding",
+  "MITM ARP Spoofing",
+  "Mirai-Ackflooding",
+  "Mirai-HTTP Flooding",
+  "Mirai-Hostbruteforceg",
+  "Mirai-UDP Flooding",
+  "Normal",
+  "Scan Hostport",
+  "Scan Port OS"
+ ],
+ "grouped_giant_vectors_kept_in_train": 0,
+ "grouped_rows_in_giant_vectors": 0,
+ "test_synthetic_fraction": 0.0,
+ "n_train": 1330416,
+ "n_val": 62937,
+ "n_test": 62545,
+ "test_exact_copy_in_train_fraction": 0.0,
+ "test_exact_copy_in_train_by_class": {
+  "DoS-Synflooding": 0.0,
+  "MITM ARP Spoofing": 0.0,
+  "Mirai-Ackflooding": 0.0,
+  "Mirai-HTTP Flooding": 0.0,
+  "Mirai-Hostbruteforceg": 0.0,
+  "Mirai-UDP Flooding": 0.0,
+  "Normal": 0.0,
+  "Scan Hostport": 0.0,
+  "Scan Port OS": 0.0
+ },
+ "prep_seconds": 18.799903631210327,
+ "train_seconds": 77.82424783706665,
+ "n_params": 15196628,
+ "inference_ms_per_sample_batched": 0.00406944624992076,
+ "test": {
+  "accuracy": 57.57134862898713,
+  "balanced_accuracy": 53.038451935541545,
+  "mcc": 0.5107943775566572,
+  "macro_f1": 50.49359946808737,
+  "weighted_f1": 59.40475023605054,
+  "precision": 50.491717078779395,
+  "recall": 53.038451935541545,
+  "f1": 50.49359946808737,
+  "confusion_matrix": [
+   [
+    5710,
+    3,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1118,
+    61,
+    75,
+    671,
+    45,
+    329,
+    298,
+    990
+   ],
+   [
+    0,
+    76,
+    3037,
+    2362,
+    392,
+    50,
+    28,
+    14,
+    40
+   ],
+   [
+    0,
+    76,
+    2954,
+    2512,
+    392,
+    50,
+    28,
+    12,
+    40
+   ],
+   [
+    1,
+    1203,
+    378,
+    601,
+    5115,
+    43,
+    1066,
+    1067,
+    1346
+   ],
+   [
+    0,
+    76,
+    2969,
+    2372,
+    390,
+    13253,
+    28,
+    12,
+    40
+   ],
+   [
+    0,
+    87,
+    4,
+    6,
+    87,
+    0,
+    3366,
+    197,
+    163
+   ],
+   [
+    0,
+    280,
+    3,
+    1,
+    354,
+    3,
+    453,
+    544,
+    497
+   ],
+   [
+    0,
+    711,
+    10,
+    7,
+    854,
+    6,
+    1176,
+    1057,
+    1353
+   ]
+  ],
+  "per_class_recall": {
+   "DoS-Synflooding": 99.89503149055284,
+   "MITM ARP Spoofing": 31.16810705324784,
+   "Mirai-Ackflooding": 50.62510418403067,
+   "Mirai-HTTP Flooding": 41.42480211081794,
+   "Mirai-Hostbruteforceg": 47.2735674676525,
+   "Mirai-UDP Flooding": 69.24242424242425,
+   "Normal": 86.08695652173913,
+   "Scan Hostport": 25.480093676814988,
+   "Scan Port OS": 26.14998067259374
+  },
+  "test_class_counts": {
+   "DoS-Synflooding": 5716,
+   "MITM ARP Spoofing": 3587,
+   "Mirai-Ackflooding": 5999,
+   "Mirai-HTTP Flooding": 6064,
+   "Mirai-Hostbruteforceg": 10820,
+   "Mirai-UDP Flooding": 19140,
+   "Normal": 3910,
+   "Scan Hostport": 2135,
+   "Scan Port OS": 5174
+  }
+ },
+ "paper_target": {
+  "accuracy": 86.76,
+  "f1": 85.55,
+  "precision": 87.28,
+  "recall": 85.25
+ }
+}

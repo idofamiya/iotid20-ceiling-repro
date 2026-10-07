@@ -1,0 +1,92 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "B",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 45,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "test_synthetic_fraction": 0.0,
+ "n_train": 936548,
+ "n_val": 62541,
+ "n_test": 62542,
+ "test_exact_copy_in_train_fraction": 0.8196731796232931,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.40394211576846306,
+  "Anomaly": 0.8481395428298083
+ },
+ "prep_seconds": 4.21501350402832,
+ "train_seconds": 43.005746364593506,
+ "n_params": 1193048,
+ "inference_ms_per_sample_batched": 0.0012403697796135684,
+ "test": {
+  "accuracy": 97.78069137539573,
+  "balanced_accuracy": 96.26939913523826,
+  "mcc": 0.8388564294143929,
+  "macro_f1": 91.6619796678786,
+  "weighted_f1": 97.88918727135925,
+  "precision": 99.61968602389553,
+  "recall": 98.00287012676392,
+  "f1": 98.80466422087876,
+  "confusion_matrix": [
+   [
+    3789,
+    219
+   ],
+   [
+    1169,
+    57365
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 94.53592814371258,
+   "Anomaly": 98.00287012676394
+  },
+  "test_class_counts": {
+   "Normal": 4008,
+   "Anomaly": 58534
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}

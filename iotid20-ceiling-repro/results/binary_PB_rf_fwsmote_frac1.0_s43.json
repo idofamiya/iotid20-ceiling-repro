@@ -1,0 +1,92 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "B",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 43,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "test_synthetic_fraction": 0.0,
+ "n_train": 936548,
+ "n_val": 62541,
+ "n_test": 62542,
+ "test_exact_copy_in_train_fraction": 0.8217198042915161,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.4241516966067864,
+  "Anomaly": 0.848942494960194
+ },
+ "prep_seconds": 4.27754282951355,
+ "train_seconds": 45.48461437225342,
+ "n_params": 1205946,
+ "inference_ms_per_sample_batched": 0.0014043564128714099,
+ "test": {
+  "accuracy": 97.77109782226344,
+  "balanced_accuracy": 96.53155335551605,
+  "mcc": 0.8395989864612569,
+  "macro_f1": 91.67049313492939,
+  "weighted_f1": 97.88530464344102,
+  "precision": 99.65932003059167,
+  "recall": 97.95332627191034,
+  "f1": 98.79895921286165,
+  "confusion_matrix": [
+   [
+    3812,
+    196
+   ],
+   [
+    1198,
+    57336
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 95.10978043912175,
+   "Anomaly": 97.95332627191034
+  },
+  "test_class_counts": {
+   "Normal": 4008,
+   "Anomaly": 58534
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}

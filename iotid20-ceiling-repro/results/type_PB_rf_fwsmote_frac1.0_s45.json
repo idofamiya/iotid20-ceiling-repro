@@ -1,0 +1,131 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "type",
+ "protocol": "B",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 45,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "DoS",
+  "MITM ARP Spoofing",
+  "Mirai",
+  "Normal",
+  "Scan"
+ ],
+ "test_synthetic_fraction": 0.0,
+ "n_train": 1661235,
+ "n_val": 62541,
+ "n_test": 62542,
+ "test_exact_copy_in_train_fraction": 0.8193214160084423,
+ "test_exact_copy_in_train_by_class": {
+  "DoS": 0.7902003704327328,
+  "MITM ARP Spoofing": 0.8346055979643766,
+  "Mirai": 0.8452481279044569,
+  "Normal": 0.4126746506986028,
+  "Scan": 0.9085957220672246
+ },
+ "prep_seconds": 10.881758213043213,
+ "train_seconds": 78.62696743011475,
+ "n_params": 7350548,
+ "inference_ms_per_sample_batched": 0.002683876824178449,
+ "test": {
+  "accuracy": 85.61606600364556,
+  "balanced_accuracy": 84.20570323563669,
+  "mcc": 0.7594837818025606,
+  "macro_f1": 80.16593740030184,
+  "weighted_f1": 86.6816396005756,
+  "precision": 77.91330181261492,
+  "recall": 84.20570323563669,
+  "f1": 80.16593740030184,
+  "confusion_matrix": [
+   [
+    5936,
+    1,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    2074,
+    451,
+    29,
+    983
+   ],
+   [
+    2,
+    1636,
+    35402,
+    239,
+    4252
+   ],
+   [
+    1,
+    37,
+    58,
+    3649,
+    263
+   ],
+   [
+    0,
+    435,
+    399,
+    208,
+    6485
+   ]
+  ],
+  "per_class_recall": {
+   "DoS": 99.94948644552954,
+   "MITM ARP Spoofing": 58.63726321741589,
+   "Mirai": 85.2423490886326,
+   "Normal": 91.04291417165669,
+   "Scan": 86.15650325494884
+  },
+  "test_class_counts": {
+   "DoS": 5939,
+   "MITM ARP Spoofing": 3537,
+   "Mirai": 41531,
+   "Normal": 4008,
+   "Scan": 7527
+  }
+ },
+ "paper_target": {
+  "accuracy": 98.15,
+  "f1": 97.51,
+  "precision": 97.23,
+  "recall": 97.73
+ }
+}

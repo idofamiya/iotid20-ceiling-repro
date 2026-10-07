@@ -1,0 +1,94 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "D",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 44,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "grouped_giant_vectors_kept_in_train": 0,
+ "grouped_rows_in_giant_vectors": 0,
+ "test_synthetic_fraction": 0.0,
+ "n_train": 936024,
+ "n_val": 62542,
+ "n_test": 62556,
+ "test_exact_copy_in_train_fraction": 0.0,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.0,
+  "Anomaly": 0.0
+ },
+ "prep_seconds": 4.325794219970703,
+ "train_seconds": 44.00770020484924,
+ "n_params": 1143162,
+ "inference_ms_per_sample_batched": 0.0012568694504411547,
+ "test": {
+  "accuracy": 96.4335954984334,
+  "balanced_accuracy": 95.4767805982707,
+  "mcc": 0.7658699642846502,
+  "macro_f1": 87.48261632269285,
+  "weighted_f1": 96.73631013850978,
+  "precision": 99.61114141431915,
+  "recall": 96.5712531131657,
+  "f1": 98.06764540297085,
+  "confusion_matrix": [
+   [
+    3713,
+    221
+   ],
+   [
+    2010,
+    56612
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 94.3823080833757,
+   "Anomaly": 96.57125311316571
+  },
+  "test_class_counts": {
+   "Normal": 3934,
+   "Anomaly": 58622
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}

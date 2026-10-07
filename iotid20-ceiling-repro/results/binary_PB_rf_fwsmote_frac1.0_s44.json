@@ -1,0 +1,92 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "B",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 44,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "test_synthetic_fraction": 0.0,
+ "n_train": 936548,
+ "n_val": 62541,
+ "n_test": 62542,
+ "test_exact_copy_in_train_fraction": 0.82087237376483,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.4126746506986028,
+  "Anomaly": 0.8488229063450302
+ },
+ "prep_seconds": 4.368954181671143,
+ "train_seconds": 42.55190920829773,
+ "n_params": 1225980,
+ "inference_ms_per_sample_batched": 0.0014263486226318415,
+ "test": {
+  "accuracy": 97.70554187585942,
+  "balanced_accuracy": 96.298976601756,
+  "mcc": 0.8348702411397896,
+  "macro_f1": 91.43164145259102,
+  "weighted_f1": 97.82382887862636,
+  "precision": 99.6297262059974,
+  "recall": 97.91232446099703,
+  "f1": 98.76355991349227,
+  "confusion_matrix": [
+   [
+    3795,
+    213
+   ],
+   [
+    1222,
+    57312
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 94.68562874251496,
+   "Anomaly": 97.91232446099703
+  },
+  "test_class_counts": {
+   "Normal": 4008,
+   "Anomaly": 58534
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}

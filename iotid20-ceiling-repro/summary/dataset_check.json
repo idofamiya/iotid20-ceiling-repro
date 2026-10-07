@@ -1,0 +1,49 @@
+{
+ "ours": {
+  "raw_rows": 625783,
+  "raw_cols": 86,
+  "clean_rows": 625415,
+  "n_features_used": 51,
+  "missing_features": [],
+  "duplicate_rows_after_clean": 430940,
+  "duplicate_feature_vectors_after_clean": 470642,
+  "counts_binary": {
+   "Anomaly": 585342,
+   "Normal": 40073
+  },
+  "counts_type": {
+   "Mirai": 415309,
+   "Scan": 75265,
+   "DoS": 59391,
+   "Normal": 40073,
+   "MITM ARP Spoofing": 35377
+  },
+  "counts_subtype": {
+   "Mirai-UDP Flooding": 183189,
+   "Mirai-Hostbruteforceg": 121178,
+   "DoS-Synflooding": 59391,
+   "Mirai-HTTP Flooding": 55818,
+   "Mirai-Ackflooding": 55124,
+   "Scan Port OS": 53073,
+   "Normal": 40073,
+   "MITM ARP Spoofing": 35377,
+   "Scan Hostport": 22192
+  }
+ },
+ "paper": {
+  "raw_rows": 625783,
+  "clean_rows": 625415,
+  "binary": {
+   "Normal": 40073,
+   "Anomaly": 585710
+  },
+  "type": {
+   "Mirai": 415677,
+   "Scan": 75265,
+   "DoS": 59391,
+   "MITM ARP Spoofing": 35377,
+   "Normal": 40073
+  },
+  "subtype_note": "Fig. 3: AckFlooding 55,124; HostBruteForce 121,181; HTTPFlooding 55,818; UDPFlooding 183,554; HostPort 22,192; OSPort 53,073; SynFlooding 59,391; ARP Spoofing 35,377 (Mirai 415,677 and balanced type count 415,309 imply the paper's Fig. 3 counts are pre-cleaning)."
+ }
+}

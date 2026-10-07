@@ -1,0 +1,91 @@
+{
+ "rows": 625415,
+ "n_all_flow_features": 76,
+ "rows_with_nan_in_other_flow_cols_filled": 0,
+ "feature_sets": {
+  "paper51": {
+   "n_features": 51,
+   "binary": {
+    "unique_vectors": 154773,
+    "rows_in_conflicting_vectors_pct": 13.31,
+    "accuracy_ceiling_pct": 99.26,
+    "balanced_accuracy_ceiling_pct": 98.01
+   },
+   "type": {
+    "unique_vectors": 154773,
+    "rows_in_conflicting_vectors_pct": 25.03,
+    "accuracy_ceiling_pct": 89.45,
+    "balanced_accuracy_ceiling_pct": 89.44
+   },
+   "subtype": {
+    "unique_vectors": 154773,
+    "rows_in_conflicting_vectors_pct": 51.88,
+    "accuracy_ceiling_pct": 69.08,
+    "balanced_accuracy_ceiling_pct": 67.64
+   }
+  },
+  "all_flow": {
+   "n_features": 76,
+   "binary": {
+    "unique_vectors": 155955,
+    "rows_in_conflicting_vectors_pct": 13.3,
+    "accuracy_ceiling_pct": 99.26,
+    "balanced_accuracy_ceiling_pct": 98.01
+   },
+   "type": {
+    "unique_vectors": 155955,
+    "rows_in_conflicting_vectors_pct": 24.97,
+    "accuracy_ceiling_pct": 89.48,
+    "balanced_accuracy_ceiling_pct": 89.47
+   },
+   "subtype": {
+    "unique_vectors": 155955,
+    "rows_in_conflicting_vectors_pct": 51.83,
+    "accuracy_ceiling_pct": 69.11,
+    "balanced_accuracy_ceiling_pct": 67.68
+   }
+  },
+  "flow+ports": {
+   "n_features": 79,
+   "binary": {
+    "unique_vectors": 261345,
+    "rows_in_conflicting_vectors_pct": 0.01,
+    "accuracy_ceiling_pct": 100.0,
+    "balanced_accuracy_ceiling_pct": 100.0
+   },
+   "type": {
+    "unique_vectors": 261345,
+    "rows_in_conflicting_vectors_pct": 0.45,
+    "accuracy_ceiling_pct": 99.95,
+    "balanced_accuracy_ceiling_pct": 99.95
+   },
+   "subtype": {
+    "unique_vectors": 261345,
+    "rows_in_conflicting_vectors_pct": 33.32,
+    "accuracy_ceiling_pct": 80.83,
+    "balanced_accuracy_ceiling_pct": 81.98
+   }
+  },
+  "flow+ids": {
+   "n_features": 81,
+   "binary": {
+    "unique_vectors": 279575,
+    "rows_in_conflicting_vectors_pct": 0.0,
+    "accuracy_ceiling_pct": 100.0,
+    "balanced_accuracy_ceiling_pct": 100.0
+   },
+   "type": {
+    "unique_vectors": 279575,
+    "rows_in_conflicting_vectors_pct": 0.06,
+    "accuracy_ceiling_pct": 99.98,
+    "balanced_accuracy_ceiling_pct": 99.97
+   },
+   "subtype": {
+    "unique_vectors": 279575,
+    "rows_in_conflicting_vectors_pct": 31.92,
+    "accuracy_ceiling_pct": 81.44,
+    "balanced_accuracy_ceiling_pct": 82.5
+   }
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "D",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 46,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "grouped_giant_vectors_kept_in_train": 0,
+ "grouped_rows_in_giant_vectors": 0,
+ "test_synthetic_fraction": 0.0,
+ "n_train": 937278,
+ "n_val": 62614,
+ "n_test": 62547,
+ "test_exact_copy_in_train_fraction": 0.0,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.0,
+  "Anomaly": 0.0
+ },
+ "prep_seconds": 4.330352067947388,
+ "train_seconds": 42.86888027191162,
+ "n_params": 1121654,
+ "inference_ms_per_sample_batched": 0.0012580794979480119,
+ "test": {
+  "accuracy": 96.54499816138265,
+  "balanced_accuracy": 95.15174813114598,
+  "mcc": 0.7848226861365841,
+  "macro_f1": 88.66949564819497,
+  "weighted_f1": 96.78528360031336,
+  "precision": 99.49603013209315,
+  "recall": 96.77341680712738,
+  "f1": 98.1158396763534,
+  "confusion_matrix": [
+   [
+    4120,
+    285
+   ],
+   [
+    1876,
+    56266
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 93.53007945516458,
+   "Anomaly": 96.77341680712738
+  },
+  "test_class_counts": {
+   "Normal": 4405,
+   "Anomaly": 58142
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}

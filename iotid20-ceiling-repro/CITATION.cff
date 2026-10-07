@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "When 99% Is Not Attainable: Leakage, Duplicates and Label Ambiguity in IoTID20-Based Intrusion Detection (code and results)"
+authors:
+  - family-names: Kisan
+    given-names: Monalisa
+    affiliation: "P.G. Department of Computer Science and Applications, Sambalpur University"
+  - family-names: Sahu
+    given-names: Amiya Kumar
+    affiliation: "P.G. Department of Computer Science and Applications, Sambalpur University"
+license: MIT
+date-released: 2026-10-07
+version: 1.0.0

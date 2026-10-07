@@ -1,0 +1,73 @@
+{
+ "rows": 625415,
+ "unique_vectors": 154773,
+ "binary": {
+  "conflicting_vectors": 1125,
+  "rows_in_conflicting_vectors": 83269,
+  "rows_in_conflicting_vectors_pct": 13.31,
+  "accuracy_ceiling_pct": 99.26,
+  "balanced_accuracy_ceiling_pct": 98.01,
+  "paper_reported_accuracy_pct": 99.6,
+  "per_class_rows_in_conflicts_pct": {
+   "Anomaly": 13.3,
+   "Normal": 13.4
+  },
+  "top_shared_label_pairs_rows": {
+   "Anomaly | Normal": 83269
+  }
+ },
+ "type": {
+  "conflicting_vectors": 6056,
+  "rows_in_conflicting_vectors": 156513,
+  "rows_in_conflicting_vectors_pct": 25.03,
+  "accuracy_ceiling_pct": 89.45,
+  "balanced_accuracy_ceiling_pct": 89.44,
+  "paper_reported_accuracy_pct": 98.15,
+  "per_class_rows_in_conflicts_pct": {
+   "DoS": 0.0,
+   "MITM ARP Spoofing": 67.9,
+   "Mirai": 14.7,
+   "Normal": 13.4,
+   "Scan": 87.9
+  },
+  "top_shared_label_pairs_rows": {
+   "Mirai | Scan": 118563,
+   "MITM ARP Spoofing | Mirai": 72266,
+   "MITM ARP Spoofing | Scan": 69518,
+   "Normal | Scan": 45402,
+   "Mirai | Normal": 34968,
+   "MITM ARP Spoofing | Normal": 8007,
+   "DoS | MITM ARP Spoofing": 88,
+   "DoS | Normal": 26
+  }
+ },
+ "subtype": {
+  "conflicting_vectors": 20028,
+  "rows_in_conflicting_vectors": 324468,
+  "rows_in_conflicting_vectors_pct": 51.88,
+  "accuracy_ceiling_pct": 69.08,
+  "balanced_accuracy_ceiling_pct": 67.64,
+  "paper_reported_accuracy_pct": 86.76,
+  "per_class_rows_in_conflicts_pct": {
+   "DoS-Synflooding": 0.0,
+   "MITM ARP Spoofing": 67.9,
+   "Mirai-Ackflooding": 98.8,
+   "Mirai-HTTP Flooding": 97.5,
+   "Mirai-Hostbruteforceg": 54.0,
+   "Mirai-UDP Flooding": 29.3,
+   "Normal": 13.4,
+   "Scan Hostport": 88.4,
+   "Scan Port OS": 89.4
+  },
+  "top_shared_label_pairs_rows": {
+   "Mirai-Ackflooding | Mirai-HTTP Flooding": 108886,
+   "Mirai-HTTP Flooding | Mirai-UDP Flooding": 107702,
+   "Mirai-Ackflooding | Mirai-UDP Flooding": 107700,
+   "Mirai-Hostbruteforceg | Scan Port OS": 95462,
+   "MITM ARP Spoofing | Mirai-Hostbruteforceg": 67904,
+   "Mirai-Hostbruteforceg | Scan Hostport": 64603,
+   "Scan Hostport | Scan Port OS": 63318,
+   "MITM ARP Spoofing | Scan Port OS": 53637
+  }
+ }
+}

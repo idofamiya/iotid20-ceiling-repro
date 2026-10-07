@@ -1,0 +1,289 @@
+task,protocol,model,oversampler,frac,seed,class,recall,n_test
+binary,A,cnngru,fwsmote,0.2,42,Normal,96.91637481848467,11707
+binary,A,cnngru,fwsmote,0.2,42,Anomaly,95.19091142051764,11707
+binary,A,rf,fwsmote,1.0,42,Normal,98.46416673784915,58535
+binary,A,rf,fwsmote,1.0,42,Anomaly,97.89182355554037,58534
+binary,A,rf,fwsmote,1.0,43,Normal,98.52737678312121,58535
+binary,A,rf,fwsmote,1.0,43,Anomaly,97.76710971401236,58534
+binary,A,rf,fwsmote,1.0,44,Normal,98.53933544033484,58535
+binary,A,rf,fwsmote,1.0,44,Anomaly,97.87473946765982,58534
+binary,A,rf,fwsmote,1.0,45,Normal,98.45730686438651,58534
+binary,A,rf,fwsmote,1.0,45,Anomaly,97.85940035875971,58535
+binary,A,rf,fwsmote,1.0,46,Normal,98.48122458741928,58534
+binary,A,rf,fwsmote,1.0,46,Anomaly,97.97557017169215,58535
+binary,B,cnngru,fwsmote,0.2,42,Normal,96.63341645885286,802
+binary,B,cnngru,fwsmote,0.2,42,Anomaly,94.78944221405996,11707
+binary,B,rf,fwsmote,1.0,42,Normal,94.76047904191617,4008
+binary,B,rf,fwsmote,1.0,42,Anomaly,97.89353196432842,58534
+binary,B,rf,fwsmote,1.0,43,Normal,95.10978043912175,4008
+binary,B,rf,fwsmote,1.0,43,Anomaly,97.95332627191034,58534
+binary,B,rf,fwsmote,1.0,44,Normal,94.68562874251496,4008
+binary,B,rf,fwsmote,1.0,44,Anomaly,97.91232446099703,58534
+binary,B,rf,fwsmote,1.0,45,Normal,94.53592814371258,4008
+binary,B,rf,fwsmote,1.0,45,Anomaly,98.00287012676394,58534
+binary,B,rf,fwsmote,1.0,46,Normal,95.10978043912175,4008
+binary,B,rf,fwsmote,1.0,46,Anomaly,97.9892028564595,58534
+binary,C,rf,fwsmote,1.0,42,Normal,97.07830151928322,2567
+binary,C,rf,fwsmote,1.0,42,Anomaly,99.40615721206439,12798
+binary,D,rf,fwsmote,1.0,42,Normal,93.87417218543047,3624
+binary,D,rf,fwsmote,1.0,42,Anomaly,97.54243041412084,58920
+binary,D,rf,fwsmote,1.0,43,Normal,93.8157894736842,3800
+binary,D,rf,fwsmote,1.0,43,Anomaly,96.64805420312553,58742
+binary,D,rf,fwsmote,1.0,44,Normal,94.3823080833757,3934
+binary,D,rf,fwsmote,1.0,44,Anomaly,96.57125311316571,58622
+binary,D,rf,fwsmote,1.0,45,Normal,94.93606138107417,3910
+binary,D,rf,fwsmote,1.0,45,Anomaly,96.68969045791762,58635
+binary,D,rf,fwsmote,1.0,46,Normal,93.53007945516458,4405
+binary,D,rf,fwsmote,1.0,46,Anomaly,96.77341680712738,58142
+subtype,A,cnngru,fwsmote,0.2,42,DoS-Synflooding,99.8089519650655,3664
+subtype,A,cnngru,fwsmote,0.2,42,MITM ARP Spoofing,62.6910480349345,3664
+subtype,A,cnngru,fwsmote,0.2,42,Mirai-Ackflooding,52.974890829694324,3664
+subtype,A,cnngru,fwsmote,0.2,42,Mirai-HTTP Flooding,31.413755458515283,3664
+subtype,A,cnngru,fwsmote,0.2,42,Mirai-Hostbruteforceg,28.356986899563317,3664
+subtype,A,cnngru,fwsmote,0.2,42,Mirai-UDP Flooding,70.98007098007098,3663
+subtype,A,cnngru,fwsmote,0.2,42,Normal,86.3264192139738,3664
+subtype,A,cnngru,fwsmote,0.2,42,Scan Hostport,45.36026200873363,3664
+subtype,A,cnngru,fwsmote,0.2,42,Scan Port OS,60.125545851528386,3664
+subtype,A,rf,fwsmote,1.0,42,DoS-Synflooding,99.96178830722201,18319
+subtype,A,rf,fwsmote,1.0,42,MITM ARP Spoofing,67.3290026748185,18319
+subtype,A,rf,fwsmote,1.0,42,Mirai-Ackflooding,47.46438124351766,18319
+subtype,A,rf,fwsmote,1.0,42,Mirai-HTTP Flooding,42.44773186309296,18319
+subtype,A,rf,fwsmote,1.0,42,Mirai-Hostbruteforceg,48.76357879796932,18319
+subtype,A,rf,fwsmote,1.0,42,Mirai-UDP Flooding,70.62612588023364,18319
+subtype,A,rf,fwsmote,1.0,42,Normal,92.6961078661499,18319
+subtype,A,rf,fwsmote,1.0,42,Scan Hostport,48.37054424368142,18319
+subtype,A,rf,fwsmote,1.0,42,Scan Port OS,67.56919045799444,18319
+subtype,A,rf,fwsmote,1.0,43,DoS-Synflooding,99.93449424095202,18319
+subtype,A,rf,fwsmote,1.0,43,MITM ARP Spoofing,67.37267318085048,18319
+subtype,A,rf,fwsmote,1.0,43,Mirai-Ackflooding,46.64555925541787,18319
+subtype,A,rf,fwsmote,1.0,43,Mirai-HTTP Flooding,42.677002019760906,18319
+subtype,A,rf,fwsmote,1.0,43,Mirai-Hostbruteforceg,48.64894371963535,18319
+subtype,A,rf,fwsmote,1.0,43,Mirai-UDP Flooding,70.57699656094765,18319
+subtype,A,rf,fwsmote,1.0,43,Normal,92.74523718543588,18319
+subtype,A,rf,fwsmote,1.0,43,Scan Hostport,49.069272340193244,18319
+subtype,A,rf,fwsmote,1.0,43,Scan Port OS,66.56476881925869,18319
+subtype,A,rf,fwsmote,1.0,44,DoS-Synflooding,99.90720017468202,18319
+subtype,A,rf,fwsmote,1.0,44,MITM ARP Spoofing,67.10519133140455,18319
+subtype,A,rf,fwsmote,1.0,44,Mirai-Ackflooding,47.3115344724057,18319
+subtype,A,rf,fwsmote,1.0,44,Mirai-HTTP Flooding,41.5470276761832,18319
+subtype,A,rf,fwsmote,1.0,44,Mirai-Hostbruteforceg,48.95463726185927,18319
+subtype,A,rf,fwsmote,1.0,44,Mirai-UDP Flooding,70.83901959713958,18319
+subtype,A,rf,fwsmote,1.0,44,Normal,92.77253125170589,18319
+subtype,A,rf,fwsmote,1.0,44,Scan Hostport,49.33129537638517,18319
+subtype,A,rf,fwsmote,1.0,44,Scan Port OS,66.19902833124078,18319
+subtype,A,rf,fwsmote,1.0,45,DoS-Synflooding,99.95632949396801,18319
+subtype,A,rf,fwsmote,1.0,45,MITM ARP Spoofing,67.53097876521645,18319
+subtype,A,rf,fwsmote,1.0,45,Mirai-Ackflooding,45.029750532234296,18319
+subtype,A,rf,fwsmote,1.0,45,Mirai-HTTP Flooding,43.8342704296086,18319
+subtype,A,rf,fwsmote,1.0,45,Mirai-Hostbruteforceg,48.86183743654129,18319
+subtype,A,rf,fwsmote,1.0,45,Mirai-UDP Flooding,70.30405589824773,18319
+subtype,A,rf,fwsmote,1.0,45,Normal,92.28669687210001,18319
+subtype,A,rf,fwsmote,1.0,45,Scan Hostport,48.86183743654129,18319
+subtype,A,rf,fwsmote,1.0,45,Scan Port OS,66.40646323489274,18319
+subtype,A,rf,fwsmote,1.0,46,DoS-Synflooding,99.91811780119002,18319
+subtype,A,rf,fwsmote,1.0,46,MITM ARP Spoofing,67.23074403624652,18319
+subtype,A,rf,fwsmote,1.0,46,Mirai-Ackflooding,47.054970249467765,18319
+subtype,A,rf,fwsmote,1.0,46,Mirai-HTTP Flooding,43.282930290954745,18319
+subtype,A,rf,fwsmote,1.0,46,Mirai-Hostbruteforceg,48.69261422566734,18319
+subtype,A,rf,fwsmote,1.0,46,Mirai-UDP Flooding,70.09116218134177,18319
+subtype,A,rf,fwsmote,1.0,46,Normal,92.60330804083192,18319
+subtype,A,rf,fwsmote,1.0,46,Scan Hostport,49.12386047273323,18319
+subtype,A,rf,fwsmote,1.0,46,Scan Port OS,66.5156394999727,18319
+subtype,B,cnngru,fwsmote,0.2,42,DoS-Synflooding,99.83164983164983,1188
+subtype,B,cnngru,fwsmote,0.2,42,MITM ARP Spoofing,57.142857142857146,707
+subtype,B,cnngru,fwsmote,0.2,42,Mirai-Ackflooding,40.888485947416136,1103
+subtype,B,cnngru,fwsmote,0.2,42,Mirai-HTTP Flooding,45.38943598925694,1117
+subtype,B,cnngru,fwsmote,0.2,42,Mirai-Hostbruteforceg,29.084158415841586,2424
+subtype,B,cnngru,fwsmote,0.2,42,Mirai-UDP Flooding,71.17903930131004,3664
+subtype,B,cnngru,fwsmote,0.2,42,Normal,87.51560549313358,801
+subtype,B,cnngru,fwsmote,0.2,42,Scan Hostport,37.47178329571106,443
+subtype,B,cnngru,fwsmote,0.2,42,Scan Port OS,63.559322033898304,1062
+subtype,B,rf,fwsmote,1.0,42,DoS-Synflooding,99.8989728910591,5939
+subtype,B,rf,fwsmote,1.0,42,MITM ARP Spoofing,54.961832061068705,3537
+subtype,B,rf,fwsmote,1.0,42,Mirai-Ackflooding,25.57591148195175,5513
+subtype,B,rf,fwsmote,1.0,42,Mirai-HTTP Flooding,25.492654962379074,5582
+subtype,B,rf,fwsmote,1.0,42,Mirai-Hostbruteforceg,48.16801452384882,12118
+subtype,B,rf,fwsmote,1.0,42,Mirai-UDP Flooding,70.33680877777171,18319
+subtype,B,rf,fwsmote,1.0,42,Normal,90.16720738707262,4007
+subtype,B,rf,fwsmote,1.0,42,Scan Hostport,35.556557007661105,2219
+subtype,B,rf,fwsmote,1.0,42,Scan Port OS,61.47324792765637,5308
+subtype,B,rf,fwsmote,1.0,43,DoS-Synflooding,99.9326485940394,5939
+subtype,B,rf,fwsmote,1.0,43,MITM ARP Spoofing,55.15973989256432,3537
+subtype,B,rf,fwsmote,1.0,43,Mirai-Ackflooding,24.922909486667876,5513
+subtype,B,rf,fwsmote,1.0,43,Mirai-HTTP Flooding,24.91938373342888,5582
+subtype,B,rf,fwsmote,1.0,43,Mirai-Hostbruteforceg,48.87770259118666,12118
+subtype,B,rf,fwsmote,1.0,43,Mirai-UDP Flooding,70.26038539221574,18319
+subtype,B,rf,fwsmote,1.0,43,Normal,91.3151984027951,4007
+subtype,B,rf,fwsmote,1.0,43,Scan Hostport,35.10590356016223,2219
+subtype,B,rf,fwsmote,1.0,43,Scan Port OS,61.83119819140919,5308
+subtype,B,rf,fwsmote,1.0,44,DoS-Synflooding,99.9663242970197,5939
+subtype,B,rf,fwsmote,1.0,44,MITM ARP Spoofing,57.56290641786825,3537
+subtype,B,rf,fwsmote,1.0,44,Mirai-Ackflooding,27.698167966624343,5513
+subtype,B,rf,fwsmote,1.0,44,Mirai-HTTP Flooding,23.181655320673595,5582
+subtype,B,rf,fwsmote,1.0,44,Mirai-Hostbruteforceg,48.77867634923255,12118
+subtype,B,rf,fwsmote,1.0,44,Mirai-UDP Flooding,71.27026584420547,18319
+subtype,B,rf,fwsmote,1.0,44,Normal,91.2652857499376,4007
+subtype,B,rf,fwsmote,1.0,44,Scan Hostport,33.7990085624155,2219
+subtype,B,rf,fwsmote,1.0,44,Scan Port OS,61.88771665410701,5308
+subtype,B,rf,fwsmote,1.0,45,DoS-Synflooding,99.94948644552954,5939
+subtype,B,rf,fwsmote,1.0,45,MITM ARP Spoofing,55.414192818772975,3537
+subtype,B,rf,fwsmote,1.0,45,Mirai-Ackflooding,26.50099764193724,5513
+subtype,B,rf,fwsmote,1.0,45,Mirai-HTTP Flooding,24.059476890003584,5582
+subtype,B,rf,fwsmote,1.0,45,Mirai-Hostbruteforceg,49.05925070143588,12118
+subtype,B,rf,fwsmote,1.0,45,Mirai-UDP Flooding,70.64796113324964,18319
+subtype,B,rf,fwsmote,1.0,45,Normal,90.86598452707761,4007
+subtype,B,rf,fwsmote,1.0,45,Scan Hostport,34.474988733663814,2219
+subtype,B,rf,fwsmote,1.0,45,Scan Port OS,63.149962321024866,5308
+subtype,B,rf,fwsmote,1.0,46,DoS-Synflooding,99.9326485940394,5939
+subtype,B,rf,fwsmote,1.0,46,MITM ARP Spoofing,55.52728300819904,3537
+subtype,B,rf,fwsmote,1.0,46,Mirai-Ackflooding,26.31960819880283,5513
+subtype,B,rf,fwsmote,1.0,46,Mirai-HTTP Flooding,23.539949838767466,5582
+subtype,B,rf,fwsmote,1.0,46,Mirai-Hostbruteforceg,48.72091104142598,12118
+subtype,B,rf,fwsmote,1.0,46,Mirai-UDP Flooding,70.3750204705497,18319
+subtype,B,rf,fwsmote,1.0,46,Normal,90.69129024207636,4007
+subtype,B,rf,fwsmote,1.0,46,Scan Hostport,35.46642631816133,2219
+subtype,B,rf,fwsmote,1.0,46,Scan Port OS,62.1326299924642,5308
+subtype,C,rf,fwsmote,1.0,42,DoS-Synflooding,99.85133795837463,2018
+subtype,C,rf,fwsmote,1.0,42,MITM ARP Spoofing,45.840130505709624,613
+subtype,C,rf,fwsmote,1.0,42,Mirai-Ackflooding,91.17647058823529,34
+subtype,C,rf,fwsmote,1.0,42,Mirai-HTTP Flooding,95.0,20
+subtype,C,rf,fwsmote,1.0,42,Mirai-Hostbruteforceg,79.65242577842143,2762
+subtype,C,rf,fwsmote,1.0,42,Mirai-UDP Flooding,99.85266259734793,4751
+subtype,C,rf,fwsmote,1.0,42,Normal,97.31203739774055,2567
+subtype,C,rf,fwsmote,1.0,42,Scan Hostport,34.57943925233645,214
+subtype,C,rf,fwsmote,1.0,42,Scan Port OS,44.354838709677416,496
+subtype,D,rf,fwsmote,1.0,42,DoS-Synflooding,99.92979992979993,5698
+subtype,D,rf,fwsmote,1.0,42,MITM ARP Spoofing,36.994911703082906,3341
+subtype,D,rf,fwsmote,1.0,42,Mirai-Ackflooding,47.89758923565689,5351
+subtype,D,rf,fwsmote,1.0,42,Mirai-HTTP Flooding,42.513863216266174,5410
+subtype,D,rf,fwsmote,1.0,42,Mirai-Hostbruteforceg,64.04599859187984,12783
+subtype,D,rf,fwsmote,1.0,42,Mirai-UDP Flooding,71.348406428766,18355
+subtype,D,rf,fwsmote,1.0,42,Normal,90.20419426048565,3624
+subtype,D,rf,fwsmote,1.0,42,Scan Hostport,36.005314437555356,2258
+subtype,D,rf,fwsmote,1.0,42,Scan Port OS,10.35988819007687,5724
+subtype,D,rf,fwsmote,1.0,43,DoS-Synflooding,99.92563673545268,5379
+subtype,D,rf,fwsmote,1.0,43,MITM ARP Spoofing,30.31329381879763,3543
+subtype,D,rf,fwsmote,1.0,43,Mirai-Ackflooding,42.3721436343852,4595
+subtype,D,rf,fwsmote,1.0,43,Mirai-HTTP Flooding,42.04886412344621,4666
+subtype,D,rf,fwsmote,1.0,43,Mirai-Hostbruteforceg,57.452574525745256,12915
+subtype,D,rf,fwsmote,1.0,43,Mirai-UDP Flooding,74.50253720280517,17539
+subtype,D,rf,fwsmote,1.0,43,Normal,89.42105263157895,3800
+subtype,D,rf,fwsmote,1.0,43,Scan Hostport,28.75594833446635,2942
+subtype,D,rf,fwsmote,1.0,43,Scan Port OS,13.234678207454976,7163
+subtype,D,rf,fwsmote,1.0,44,DoS-Synflooding,99.88465974625144,6069
+subtype,D,rf,fwsmote,1.0,44,MITM ARP Spoofing,35.03030303030303,3300
+subtype,D,rf,fwsmote,1.0,44,Mirai-Ackflooding,45.4313332117454,5483
+subtype,D,rf,fwsmote,1.0,44,Mirai-HTTP Flooding,43.81089859256586,5542
+subtype,D,rf,fwsmote,1.0,44,Mirai-Hostbruteforceg,57.85425422250416,12611
+subtype,D,rf,fwsmote,1.0,44,Mirai-UDP Flooding,72.27727963924283,19071
+subtype,D,rf,fwsmote,1.0,44,Normal,87.82409761057448,3934
+subtype,D,rf,fwsmote,1.0,44,Scan Hostport,24.154589371980677,2070
+subtype,D,rf,fwsmote,1.0,44,Scan Port OS,27.725647899910633,4476
+subtype,D,rf,fwsmote,1.0,45,DoS-Synflooding,99.89503149055284,5716
+subtype,D,rf,fwsmote,1.0,45,MITM ARP Spoofing,31.16810705324784,3587
+subtype,D,rf,fwsmote,1.0,45,Mirai-Ackflooding,50.62510418403067,5999
+subtype,D,rf,fwsmote,1.0,45,Mirai-HTTP Flooding,41.42480211081794,6064
+subtype,D,rf,fwsmote,1.0,45,Mirai-Hostbruteforceg,47.2735674676525,10820
+subtype,D,rf,fwsmote,1.0,45,Mirai-UDP Flooding,69.24242424242425,19140
+subtype,D,rf,fwsmote,1.0,45,Normal,86.08695652173913,3910
+subtype,D,rf,fwsmote,1.0,45,Scan Hostport,25.480093676814988,2135
+subtype,D,rf,fwsmote,1.0,45,Scan Port OS,26.14998067259374,5174
+subtype,D,rf,fwsmote,1.0,46,DoS-Synflooding,99.86639946559787,5988
+subtype,D,rf,fwsmote,1.0,46,MITM ARP Spoofing,37.277648878576954,3879
+subtype,D,rf,fwsmote,1.0,46,Mirai-Ackflooding,44.45015416238438,5838
+subtype,D,rf,fwsmote,1.0,46,Mirai-HTTP Flooding,41.752224503764545,5844
+subtype,D,rf,fwsmote,1.0,46,Mirai-Hostbruteforceg,44.613361821020625,12169
+subtype,D,rf,fwsmote,1.0,46,Mirai-UDP Flooding,64.99817762118819,16462
+subtype,D,rf,fwsmote,1.0,46,Normal,89.12599318955732,4405
+subtype,D,rf,fwsmote,1.0,46,Scan Hostport,38.53763440860215,2325
+subtype,D,rf,fwsmote,1.0,46,Scan Port OS,14.990243037076459,5637
+type,A,cnngru,fwsmote,0.2,42,DoS,99.87961959792946,8307
+type,A,cnngru,fwsmote,0.2,42,MITM ARP Spoofing,63.97784733927281,8306
+type,A,cnngru,fwsmote,0.2,42,Mirai,76.7999036840838,8306
+type,A,cnngru,fwsmote,0.2,42,Normal,89.58709522089804,8307
+type,A,cnngru,fwsmote,0.2,42,Scan,91.90946303876716,8306
+type,A,rf,fwsmote,1.0,42,DoS,99.95906672124437,41531
+type,A,rf,fwsmote,1.0,42,MITM ARP Spoofing,73.31150225133032,41531
+type,A,rf,fwsmote,1.0,42,Mirai,85.23753340877899,41531
+type,A,rf,fwsmote,1.0,42,Normal,94.52216416652621,41531
+type,A,rf,fwsmote,1.0,42,Scan,90.81409067925165,41531
+type,A,rf,fwsmote,1.0,43,DoS,99.95665888131757,41531
+type,A,rf,fwsmote,1.0,43,MITM ARP Spoofing,73.72805855866702,41531
+type,A,rf,fwsmote,1.0,43,Mirai,85.00397293587922,41531
+type,A,rf,fwsmote,1.0,43,Normal,94.55828176542823,41531
+type,A,rf,fwsmote,1.0,43,Scan,90.35660109315933,41531
+type,A,rf,fwsmote,1.0,44,DoS,99.95184320146397,41531
+type,A,rf,fwsmote,1.0,44,MITM ARP Spoofing,73.65100768100936,41531
+type,A,rf,fwsmote,1.0,44,Mirai,85.04249837470805,41531
+type,A,rf,fwsmote,1.0,44,Normal,94.70756784088994,41531
+type,A,rf,fwsmote,1.0,44,Scan,90.33974621367172,41531
+type,A,rf,fwsmote,1.0,45,DoS,99.94461968168356,41531
+type,A,rf,fwsmote,1.0,45,MITM ARP Spoofing,73.58840384291253,41531
+type,A,rf,fwsmote,1.0,45,Mirai,85.13881197178011,41531
+type,A,rf,fwsmote,1.0,45,Normal,94.48845440755099,41531
+type,A,rf,fwsmote,1.0,45,Scan,90.55885964701066,41531
+type,A,rf,fwsmote,1.0,46,DoS,99.97351376080518,41531
+type,A,rf,fwsmote,1.0,46,MITM ARP Spoofing,73.71361151910621,41531
+type,A,rf,fwsmote,1.0,46,Mirai,84.99915725602563,41531
+type,A,rf,fwsmote,1.0,46,Normal,94.52938768630662,41531
+type,A,rf,fwsmote,1.0,46,Scan,90.84298475837326,41531
+type,B,cnngru,fwsmote,0.2,42,DoS,99.91582491582491,1188
+type,B,cnngru,fwsmote,0.2,42,MITM ARP Spoofing,61.52758132956153,707
+type,B,cnngru,fwsmote,0.2,42,Mirai,76.59804983748646,8307
+type,B,cnngru,fwsmote,0.2,42,Normal,91.51061173533084,801
+type,B,cnngru,fwsmote,0.2,42,Scan,91.10225763612218,1506
+type,B,rf,fwsmote,1.0,42,DoS,99.91581074254925,5939
+type,B,rf,fwsmote,1.0,42,MITM ARP Spoofing,58.24144755442465,3537
+type,B,rf,fwsmote,1.0,42,Mirai,85.2519804483398,41531
+type,B,rf,fwsmote,1.0,42,Normal,90.99301397205589,4008
+type,B,rf,fwsmote,1.0,42,Scan,85.73136707851734,7527
+type,B,rf,fwsmote,1.0,43,DoS,99.94948644552954,5939
+type,B,rf,fwsmote,1.0,43,MITM ARP Spoofing,58.55244557534634,3537
+type,B,rf,fwsmote,1.0,43,Mirai,85.29772940694903,41531
+type,B,rf,fwsmote,1.0,43,Normal,91.09281437125749,4008
+type,B,rf,fwsmote,1.0,43,Scan,85.55865550684203,7527
+type,B,rf,fwsmote,1.0,44,DoS,99.91581074254925,5939
+type,B,rf,fwsmote,1.0,44,MITM ARP Spoofing,58.91998869098106,3537
+type,B,rf,fwsmote,1.0,44,Mirai,85.28569020731501,41531
+type,B,rf,fwsmote,1.0,44,Normal,91.49201596806387,4008
+type,B,rf,fwsmote,1.0,44,Scan,85.9439351667331,7527
+type,B,rf,fwsmote,1.0,45,DoS,99.94948644552954,5939
+type,B,rf,fwsmote,1.0,45,MITM ARP Spoofing,58.63726321741589,3537
+type,B,rf,fwsmote,1.0,45,Mirai,85.2423490886326,41531
+type,B,rf,fwsmote,1.0,45,Normal,91.04291417165669,4008
+type,B,rf,fwsmote,1.0,45,Scan,86.15650325494884,7527
+type,B,rf,fwsmote,1.0,46,DoS,99.94948644552954,5939
+type,B,rf,fwsmote,1.0,46,MITM ARP Spoofing,57.873904438789936,3537
+type,B,rf,fwsmote,1.0,46,Mirai,85.57222315860442,41531
+type,B,rf,fwsmote,1.0,46,Normal,91.74151696606786,4008
+type,B,rf,fwsmote,1.0,46,Scan,85.9306496612196,7527
+type,C,rf,fwsmote,1.0,42,DoS,99.90089197224975,2018
+type,C,rf,fwsmote,1.0,42,MITM ARP Spoofing,44.11764705882353,612
+type,C,rf,fwsmote,1.0,42,Mirai,92.25777578876706,8938
+type,C,rf,fwsmote,1.0,42,Normal,96.41604986365407,2567
+type,C,rf,fwsmote,1.0,42,Scan,60.24423337856174,737
+type,D,rf,fwsmote,1.0,42,DoS,99.92979992979993,5698
+type,D,rf,fwsmote,1.0,42,MITM ARP Spoofing,42.83148757856929,3341
+type,D,rf,fwsmote,1.0,42,Mirai,87.27415928781116,41899
+type,D,rf,fwsmote,1.0,42,Normal,90.17660044150111,3624
+type,D,rf,fwsmote,1.0,42,Scan,47.08093209721874,7982
+type,D,rf,fwsmote,1.0,43,DoS,99.92563673545268,5379
+type,D,rf,fwsmote,1.0,43,MITM ARP Spoofing,35.70420547558566,3543
+type,D,rf,fwsmote,1.0,43,Mirai,83.24310713836083,39715
+type,D,rf,fwsmote,1.0,43,Normal,90.1842105263158,3800
+type,D,rf,fwsmote,1.0,43,Scan,50.717466600692724,10105
+type,D,rf,fwsmote,1.0,44,DoS,99.88465974625144,6069
+type,D,rf,fwsmote,1.0,44,MITM ARP Spoofing,45.18181818181818,3300
+type,D,rf,fwsmote,1.0,44,Mirai,85.31622450652118,42707
+type,D,rf,fwsmote,1.0,44,Normal,90.44229791560753,3934
+type,D,rf,fwsmote,1.0,44,Scan,50.534677665750074,6546
+type,D,rf,fwsmote,1.0,45,DoS,99.89503149055284,5716
+type,D,rf,fwsmote,1.0,45,MITM ARP Spoofing,51.77028157234458,3587
+type,D,rf,fwsmote,1.0,45,Mirai,86.1885158127692,42023
+type,D,rf,fwsmote,1.0,45,Normal,89.46291560102301,3910
+type,D,rf,fwsmote,1.0,45,Scan,56.13627035162129,7309
+type,D,rf,fwsmote,1.0,46,DoS,99.86639946559787,5988
+type,D,rf,fwsmote,1.0,46,MITM ARP Spoofing,42.021139468935296,3879
+type,D,rf,fwsmote,1.0,46,Mirai,81.6709250117828,40313
+type,D,rf,fwsmote,1.0,46,Normal,90.37457434733258,4405
+type,D,rf,fwsmote,1.0,46,Scan,53.416227078623464,7962

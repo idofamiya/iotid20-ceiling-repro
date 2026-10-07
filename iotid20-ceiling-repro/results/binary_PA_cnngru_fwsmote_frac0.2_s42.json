@@ -1,0 +1,148 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "A",
+ "model": "cnngru",
+ "oversampler": "fwsmote",
+ "frac": 0.2,
+ "epochs": null,
+ "batch": 64,
+ "seed": 42,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "subsample_rows": 125083,
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "test_synthetic_fraction": 0.4652344751003673,
+ "test_synthetic_fraction_by_class": {
+  "Normal": 0.9304689502007346,
+  "Anomaly": 0.0
+ },
+ "n_train": 187310,
+ "n_val": 23414,
+ "n_test": 23414,
+ "test_exact_copy_in_train_fraction": 0.4316648159220979,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.16827539079183396,
+  "Anomaly": 0.6950542410523618
+ },
+ "prep_seconds": 1.526700735092163,
+ "n_params": 371649,
+ "train_seconds": 1036.8202500343323,
+ "history": {
+  "accuracy": [
+   0.9439111351966858,
+   0.9545726180076599,
+   0.9571352601051331,
+   0.9580481648445129,
+   0.9590038061141968,
+   0.9598099589347839,
+   0.9606214165687561,
+   0.9611339569091797,
+   0.9614916443824768,
+   0.9622604250907898
+  ],
+  "loss": [
+   0.14863531291484833,
+   0.12350495159626007,
+   0.11752183735370636,
+   0.11366679519414902,
+   0.11105845868587494,
+   0.1076517403125763,
+   0.10537879168987274,
+   0.10339637845754623,
+   0.1015307828783989,
+   0.09987000375986099
+  ],
+  "val_accuracy": [
+   0.9516955614089966,
+   0.9537029266357422,
+   0.9567779898643494,
+   0.9573759436607361,
+   0.9586999416351318,
+   0.9571196436882019,
+   0.960280179977417,
+   0.9589134454727173,
+   0.9606645703315735,
+   0.9591270089149475
+  ],
+  "val_loss": [
+   0.12538845837116241,
+   0.11851844191551208,
+   0.11399585008621216,
+   0.11095669865608215,
+   0.10749422758817673,
+   0.10812581330537796,
+   0.10257693380117416,
+   0.10606741160154343,
+   0.10117761045694351,
+   0.10265355557203293
+  ]
+ },
+ "latency_ms_single_sample_median": 246.44249999983003,
+ "inference_ms_per_sample_batched": 0.11378491557183107,
+ "test": {
+  "accuracy": 96.05364311950115,
+  "balanced_accuracy": 96.05364311950115,
+  "mcc": 0.9212100050223223,
+  "macro_f1": 96.05334936793277,
+  "weighted_f1": 96.05334936793277,
+  "precision": 96.86223381138636,
+  "recall": 95.19091142051764,
+  "f1": 96.01930036188179,
+  "confusion_matrix": [
+   [
+    11346,
+    361
+   ],
+   [
+    563,
+    11144
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 96.91637481848467,
+   "Anomaly": 95.19091142051764
+  },
+  "test_class_counts": {
+   "Normal": 11707,
+   "Anomaly": 11707
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}

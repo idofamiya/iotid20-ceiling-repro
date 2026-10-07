@@ -1,0 +1,92 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "B",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 46,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "test_synthetic_fraction": 0.0,
+ "n_train": 936548,
+ "n_val": 62541,
+ "n_test": 62542,
+ "test_exact_copy_in_train_fraction": 0.8186978350548432,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.40219560878243515,
+  "Anomaly": 0.8472170020842588
+ },
+ "prep_seconds": 4.428394556045532,
+ "train_seconds": 43.49843788146973,
+ "n_params": 1210642,
+ "inference_ms_per_sample_batched": 0.0013291048578929177,
+ "test": {
+  "accuracy": 97.80467525822647,
+  "balanced_accuracy": 96.54949164779063,
+  "mcc": 0.8415349568663492,
+  "macro_f1": 91.77831196210336,
+  "weighted_f1": 97.91508449146014,
+  "precision": 99.65944433826212,
+  "recall": 97.98920285645949,
+  "f1": 98.8172663605744,
+  "confusion_matrix": [
+   [
+    3812,
+    196
+   ],
+   [
+    1177,
+    57357
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 95.10978043912175,
+   "Anomaly": 97.9892028564595
+  },
+  "test_class_counts": {
+   "Normal": 4008,
+   "Anomaly": 58534
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}

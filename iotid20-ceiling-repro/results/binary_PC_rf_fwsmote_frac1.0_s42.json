@@ -1,0 +1,100 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "C",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 42,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "dedup_rows_before": 625415,
+ "dedup_conflicting_vectors": 1125,
+ "dedup_rows_in_conflicting_vectors": 83269,
+ "dedup_rows_after": 153648,
+ "dedup_class_counts": {
+  "Normal": 25670,
+  "Anomaly": 127978
+ },
+ "test_synthetic_fraction": 0.0,
+ "n_train": 204764,
+ "n_val": 15365,
+ "n_test": 15365,
+ "test_exact_copy_in_train_fraction": 0.0,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.0,
+  "Anomaly": 0.0
+ },
+ "prep_seconds": 2.0321922302246094,
+ "train_seconds": 7.322845458984375,
+ "n_params": 445168,
+ "inference_ms_per_sample_batched": 0.0035611961704878556,
+ "test": {
+  "accuracy": 99.01724698991214,
+  "balanced_accuracy": 98.2422293656738,
+  "mcc": 0.9646943998730303,
+  "macro_f1": 98.23471866177003,
+  "weighted_f1": 99.01732348339485,
+  "precision": 99.41392513870439,
+  "recall": 99.40615721206439,
+  "f1": 99.41004102363743,
+  "confusion_matrix": [
+   [
+    2492,
+    75
+   ],
+   [
+    76,
+    12722
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 97.07830151928322,
+   "Anomaly": 99.40615721206439
+  },
+  "test_class_counts": {
+   "Normal": 2567,
+   "Anomaly": 12798
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}

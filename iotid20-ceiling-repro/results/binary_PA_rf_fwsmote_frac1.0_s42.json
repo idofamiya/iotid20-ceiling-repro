@@ -1,0 +1,96 @@
+{
+ "csv": "../IoT Network Intrusion Dataset.csv",
+ "task": "binary",
+ "protocol": "A",
+ "model": "rf",
+ "oversampler": "fwsmote",
+ "frac": 1.0,
+ "epochs": null,
+ "batch": 64,
+ "seed": 42,
+ "out": "results",
+ "raw_rows": 625783,
+ "raw_cols": 86,
+ "clean_rows": 625415,
+ "n_features_used": 51,
+ "missing_features": [],
+ "duplicate_rows_after_clean": 430940,
+ "duplicate_feature_vectors_after_clean": 470642,
+ "counts_binary": {
+  "Anomaly": 585342,
+  "Normal": 40073
+ },
+ "counts_type": {
+  "Mirai": 415309,
+  "Scan": 75265,
+  "DoS": 59391,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377
+ },
+ "counts_subtype": {
+  "Mirai-UDP Flooding": 183189,
+  "Mirai-Hostbruteforceg": 121178,
+  "DoS-Synflooding": 59391,
+  "Mirai-HTTP Flooding": 55818,
+  "Mirai-Ackflooding": 55124,
+  "Scan Port OS": 53073,
+  "Normal": 40073,
+  "MITM ARP Spoofing": 35377,
+  "Scan Hostport": 22192
+ },
+ "classes": [
+  "Normal",
+  "Anomaly"
+ ],
+ "test_synthetic_fraction": 0.4662549436657014,
+ "test_synthetic_fraction_by_class": {
+  "Normal": 0.9325019219270522,
+  "Anomaly": 0.0
+ },
+ "n_train": 936547,
+ "n_val": 117068,
+ "n_test": 117069,
+ "test_exact_copy_in_train_fraction": 0.5809906977936089,
+ "test_exact_copy_in_train_by_class": {
+  "Normal": 0.3132997352011617,
+  "Anomaly": 0.8486862336419858
+ },
+ "prep_seconds": 5.203551530838013,
+ "train_seconds": 47.79896020889282,
+ "n_params": 1252342,
+ "inference_ms_per_sample_batched": 0.0013618751750520126,
+ "test": {
+  "accuracy": 98.17799759116419,
+  "balanced_accuracy": 98.17799514669477,
+  "mcc": 0.9635757307021469,
+  "macro_f1": 98.17798258231956,
+  "weighted_f1": 98.17798262698875,
+  "precision": 98.4552999192426,
+  "recall": 97.89182355554037,
+  "f1": 98.17275320603429,
+  "confusion_matrix": [
+   [
+    57636,
+    899
+   ],
+   [
+    1234,
+    57300
+   ]
+  ],
+  "per_class_recall": {
+   "Normal": 98.46416673784915,
+   "Anomaly": 97.89182355554037
+  },
+  "test_class_counts": {
+   "Normal": 58535,
+   "Anomaly": 58534
+  }
+ },
+ "paper_target": {
+  "accuracy": 99.6,
+  "f1": 99.09,
+  "precision": 99.17,
+  "recall": 99.02
+ }
+}
